@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "ION WAKE",
+      "hasCanvas": true,
+      "bodyTextLen": 286,
+      "bodyTextHash": "dff5d21d9a904362c549237f78fe93990776dc8112d6116985939749968e8adb",
+      "bodyTextPrefix": "SECTOR 7 · ION LINE ION WAKE Hold the ion line. Wave the swarm. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "ION WAKE",
+      "hasCanvas": true,
+      "bodyTextLen": 255,
+      "bodyTextHash": "422fb0c9b1e36bfe2bfd4713e26e548da6d4e7e89dff1518d88652b6a109b3cd",
+      "bodyTextPrefix": "SECTOR 7 · ION LINE ION WAKE Hold the ion line. Wave the swarm. ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

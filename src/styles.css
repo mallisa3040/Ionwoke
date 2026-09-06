@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07090d;
+  --color-surface: #12151c;
+  --color-surface-2: #1a1f29;
+  --color-fg: #e8eef6;
+  --color-muted: #8b95a7;
+  --color-primary: #3ee0c5;
+  --color-primary-dim: #1a8f7e;
+  --color-danger: #ff5a6a;
+  --color-gold: #f0c14a;
+  --color-border: #2a3140;
+  --color-ad: #0c1016;
+  --radius: 0.75rem;
+  --font-display: "Oxanium", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --ad-banner-h: 60px;
+}
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+    color: var(--color-fg);
+    overflow: hidden;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.game-vignette {
+  background:
+    radial-gradient(ellipse at 50% 18%, rgb(62 224 197 / 0.08), transparent 42%),
+    linear-gradient(180deg, rgb(7 9 13 / 0.2), rgb(7 9 13 / 0.72) 70%, rgb(7 9 13 / 0.88));
+}
+
+.reveal {
+  animation: reveal 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.reveal-delay {
+  animation-delay: 80ms;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+  }
+}
